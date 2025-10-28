@@ -1,0 +1,22 @@
+/* Общий класс для содержимого всех узлов */
+.node-content-wrapper {
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  transition: opacity 0.15s ease-in-out;
+}
+
+.simplified .vue-flow__node {
+  /* Убираем лишние детали у самого узла */
+  box-shadow: none !important;
+}
+
+.simplified .node-content-wrapper > * {
+  /* Скрываем все дочерние элементы внутри обертки */
+  opacity: 0;
+}
+
+.simplified .vue-flow__handle {
+  /* Также скрываем точки подключения */
+  display: none;
+}

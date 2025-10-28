@@ -1,0 +1,7 @@
+Для создания пользователя откройте
+  терминал в C:\automation\flowappFull\server и выполните node createUser.js <name> <email> <password>, подставив реальные данные. Например: node createUser.js "John
+  Doe" "john.doe@example.com" "a-very-secure-password"
+
+  для запуска монго sudo mongod --dbpath ~/data/db
+  если вдруг повреждены служебные монго файлы sudo rm ~/data/db/storage.bson
+sudo rm ~/data/db/mongod.lock

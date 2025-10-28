@@ -1,0 +1,27 @@
+{
+  "_": {
+    "postman_variable_scope": "globals"
+  },
+  "id": "68df822e34b0483373b871ca",
+  "name": "temp",
+  "values": [
+    {
+      "type": "any",
+      "value": "184366ea-4718-455e-8e2d-9d288e30719d",
+      "key": "globals_access_token"
+    },
+    {
+      "type": "any",
+      "value": "b93a9bce-0877-444f-a8f7-fa800af4b3a0",
+      "key": "globals_extra_token"
+    },
+    {
+      "type": "any",
+      "value": "00b3fe1b-4bd9-4abe-a1fa-95f165be1a65",
+      "key": "globals_refresh_token"
+    }
+  ],
+  "_postman_variable_scope": "globals",
+  "_postman_exported_at": "2025-10-28T09:39:31.928Z",
+  "_postman_exported_using": "Newman/6.2.1"
+}
