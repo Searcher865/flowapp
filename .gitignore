@@ -1,6 +1,7 @@
 server/.DS_Store
 server/node_modules/
 server/.env
+server/src/runCollection/
 
 client/.DS_Store
 client/node_modules/
